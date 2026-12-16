@@ -79,6 +79,9 @@ jobs:
           - image: fedora
             version: "45"
             platform: "linux/amd64"
+          - image: fedora
+            version: "46"
+            platform: "linux/amd64"
 
     steps:
       - name: Checkout repository
