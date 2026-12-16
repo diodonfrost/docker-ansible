@@ -17,6 +17,7 @@ Provides docker containers use for testing ansible role on some operating system
 | [CentOS 8][CentOS]               | [ansible-centos:8][]            | [diodonfrost/ansible-centos:8][]            |
 | [CentOS 7][CentOS]               | [ansible-centos:7][]            | [diodonfrost/ansible-centos:7][]            |
 | [CentOS 6][CentOS]               | [ansible-centos:6][]            | [diodonfrost/ansible-centos:6][]            |
+| [Fedora 46][Fedora]              | [ansible-fedora:46][]           | [diodonfrost/ansible-fedora:46][]           |
 | [Fedora 45][Fedora]              | [ansible-fedora:45][]           | [diodonfrost/ansible-fedora:45][]           |
 | [Fedora 44][Fedora]              | [ansible-fedora:44][]           | [diodonfrost/ansible-fedora:44][]           |
 | [Fedora 40][Fedora]              | [ansible-fedora:40][]           | [diodonfrost/ansible-fedora:40][]           |
@@ -55,10 +56,12 @@ Provides docker containers use for testing ansible role on some operating system
 | [Oraclelinux 8][Oraclelinux]     | [ansible-oraclelinux:8][]       | [diodonfrost/ansible-oraclelinux:8][]       |
 | [Oraclelinux 7][Oraclelinux]     | [ansible-oraclelinux:7][]       | [diodonfrost/ansible-oraclelinux:7][]       |
 | [Oraclelinux 6][Oraclelinux]     | [ansible-oraclelinux:6][]       | [diodonfrost/ansible-oraclelinux:6][]       |
+| [Amazonlinux 2027][Amazonlinux]  | [ansible-amazonlinux:2027][]    | [diodonfrost/ansible-amazonlinux:2027][]    |
 | [Amazonlinux 2023][Amazonlinux]  | [ansible-amazonlinux:2023][]    | [diodonfrost/ansible-amazonlinux:2023][]    |
 | [Amazonlinux 2][Amazonlinux]     | [ansible-amazonlinux:2][]       | [diodonfrost/ansible-amazonlinux:2][]       |
 | [Amazonlinux 1][Amazonlinux]     | [ansible-amazonlinux:1][]       | [diodonfrost/ansible-amazonlinux:1][]       |
 | [Opensuse tumbleweed][Opensuse]  | [ansible-opensuse:tumbleweed][] | [diodonfrost/ansible-opensuse:tumbleweed][] |
+| [Opensuse 16.1][Opensuse]        | [ansible-opensuse:16.1][]       | [diodonfrost/ansible-opensuse:16.1][]       |
 | [Opensuse 16.0][Opensuse]        | [ansible-opensuse:16.0][]       | [diodonfrost/ansible-opensuse:16.0][]       |
 | [Opensuse leap][Opensuse]        | [ansible-opensuse:leap][]       | [diodonfrost/ansible-opensuse:leap][]       |
 | [Opensuse 15.1][Opensuse]        | [ansible-opensuse:15.1][]       | [diodonfrost/ansible-opensuse:15.1][]       |
@@ -70,6 +73,7 @@ Provides docker containers use for testing ansible role on some operating system
 | [Gentoo][Gentoo]                 | [ansible-gentoo:latest][]       | [diodonfrost/ansible-gentoo:latest][]       |
 | [Clearlinux][Clearlinux]         | [ansible-clearlinux:latest][]   | [diodonfrost/ansible-clearlinux:latest][]   |
 | [Pureos][Pureos]                 | [ansible-pureos:byzantium][]    | [diodonfrost/ansible-pureos:byzantium][]    |
+| [ubi-minimal 10][ubi-minimal]    | [ansible-ubi-minimal:10][]      | [diodonfrost/ansible-ubi-minimal:10][]      |
 | [ubi-minimal 9][ubi-minimal]     | [ansible-ubi-minimal:9][]       | [diodonfrost/ansible-ubi-minimal:9][]       |
 | [ubi-minimal 8][ubi-minimal]     | [ansible-ubi-minimal:8][]       | [diodonfrost/ansible-ubi-minimal:8][]       |
 | [Rockylinux 10][Rockylinux]      | [ansible-rockylinux:10][]       | [diodonfrost/ansible-rockylinux:10][]       |
@@ -103,6 +107,7 @@ Provides docker containers use for testing ansible role on some operating system
 [ansible-centos:8]: https://github.com/diodonfrost/docker-ansible/blob/master/centos-ansible/Dockerfile.centos-8
 [ansible-centos:7]: https://github.com/diodonfrost/docker-ansible/blob/master/centos-ansible/Dockerfile.centos-7
 [ansible-centos:6]: https://github.com/diodonfrost/docker-ansible/blob/master/centos-ansible/Dockerfile.centos-6
+[ansible-fedora:46]: https://github.com/diodonfrost/docker-ansible/blob/master/fedora-ansible/Dockerfile.fedora-46
 [ansible-fedora:45]: https://github.com/diodonfrost/docker-ansible/blob/master/fedora-ansible/Dockerfile.fedora-45
 [ansible-fedora:44]: https://github.com/diodonfrost/docker-ansible/blob/master/fedora-ansible/Dockerfile.fedora-44
 [ansible-fedora:40]: https://github.com/diodonfrost/docker-ansible/blob/master/fedora-ansible/Dockerfile.fedora-40
@@ -141,10 +146,12 @@ Provides docker containers use for testing ansible role on some operating system
 [ansible-oraclelinux:8]: https://github.com/diodonfrost/docker-ansible/blob/master/oraclelinux-ansible/Dockerfile.oraclelinux-8
 [ansible-oraclelinux:7]: https://github.com/diodonfrost/docker-ansible/blob/master/oraclelinux-ansible/Dockerfile.oraclelinux-7
 [ansible-oraclelinux:6]: https://github.com/diodonfrost/docker-ansible/blob/master/oraclelinux-ansible/Dockerfile.oraclelinux-6
+[ansible-amazonlinux:2027]: https://github.com/diodonfrost/docker-ansible/blob/master/amazonlinux-ansible/Dockerfile.amazonlinux-2027
 [ansible-amazonlinux:2023]: https://github.com/diodonfrost/docker-ansible/blob/master/amazonlinux-ansible/Dockerfile.amazonlinux-2023
 [ansible-amazonlinux:2]: https://github.com/diodonfrost/docker-ansible/blob/master/amazonlinux-ansible/Dockerfile.amazonlinux-2
 [ansible-amazonlinux:1]: https://github.com/diodonfrost/docker-ansible/blob/master/amazonlinux-ansible/Dockerfile.amazonlinux-1
 [ansible-opensuse:tumbleweed]: https://github.com/diodonfrost/docker-ansible/blob/master/opensuse-ansible/Dockerfile.opensuse-tumbleweed
+[ansible-opensuse:16.1]: https://github.com/diodonfrost/docker-ansible/blob/master/opensuse-ansible/Dockerfile.opensuse-16.1
 [ansible-opensuse:16.0]: https://github.com/diodonfrost/docker-ansible/blob/master/opensuse-ansible/Dockerfile.opensuse-16.0
 [ansible-opensuse:leap]: https://github.com/diodonfrost/docker-ansible/blob/master/opensuse-ansible/Dockerfile.opensuse-leap
 [ansible-opensuse:15.1]: https://github.com/diodonfrost/docker-ansible/blob/master/opensuse-ansible/Dockerfile.opensuse-15.1
@@ -156,6 +163,7 @@ Provides docker containers use for testing ansible role on some operating system
 [ansible-gentoo:latest]: https://github.com/diodonfrost/docker-ansible/blob/master/gentoo-ansible/Dockerfile.gentoo-latest
 [ansible-clearlinux:latest]: https://github.com/diodonfrost/docker-ansible/blob/master/clearlinux-ansible/Dockerfile.clearlinux-latest
 [ansible-pureos:byzantium]: https://github.com/diodonfrost/docker-ansible/blob/master/pureos-ansible/Dockerfile.pureos-byzantium
+[ansible-ubi-minimal:10]: https://github.com/diodonfrost/docker-ansible/blob/master/ubi-minimal-ansible/Dockerfile.ubi-minimal-10
 [ansible-ubi-minimal:9]: https://github.com/diodonfrost/docker-ansible/blob/master/ubi-minimal-ansible/Dockerfile.ubi-minimal-9
 [ansible-ubi-minimal:8]: https://github.com/diodonfrost/docker-ansible/blob/master/ubi-minimal-ansible/Dockerfile.ubi-minimal-8
 [ansible-rockylinux:10]: https://github.com/diodonfrost/docker-ansible/tree/master/rockylinux-ansible/Dockerfile.rockylinux-10
@@ -171,6 +179,7 @@ Provides docker containers use for testing ansible role on some operating system
 [diodonfrost/ansible-centos:8]: https://hub.docker.com/r/diodonfrost/ansible-centos
 [diodonfrost/ansible-centos:7]: https://hub.docker.com/r/diodonfrost/ansible-centos
 [diodonfrost/ansible-centos:6]: https://hub.docker.com/r/diodonfrost/ansible-centos
+[diodonfrost/ansible-fedora:46]: https://hub.docker.com/r/diodonfrost/ansible-fedora
 [diodonfrost/ansible-fedora:45]: https://hub.docker.com/r/diodonfrost/ansible-fedora
 [diodonfrost/ansible-fedora:44]: https://hub.docker.com/r/diodonfrost/ansible-fedora
 [diodonfrost/ansible-fedora:40]: https://hub.docker.com/r/diodonfrost/ansible-fedora
@@ -209,10 +218,12 @@ Provides docker containers use for testing ansible role on some operating system
 [diodonfrost/ansible-oraclelinux:8]: https://hub.docker.com/r/diodonfrost/ansible-oraclelinux
 [diodonfrost/ansible-oraclelinux:7]: https://hub.docker.com/r/diodonfrost/ansible-oraclelinux
 [diodonfrost/ansible-oraclelinux:6]: https://hub.docker.com/r/diodonfrost/ansible-oraclelinux
+[diodonfrost/ansible-amazonlinux:2027]: https://hub.docker.com/r/diodonfrost/ansible-amazonlinux
 [diodonfrost/ansible-amazonlinux:2023]: https://hub.docker.com/r/diodonfrost/ansible-amazonlinux
 [diodonfrost/ansible-amazonlinux:2]: https://hub.docker.com/r/diodonfrost/ansible-amazonlinux
 [diodonfrost/ansible-amazonlinux:1]: https://hub.docker.com/r/diodonfrost/ansible-oraclelinux
 [diodonfrost/ansible-opensuse:tumbleweed]: https://hub.docker.com/r/diodonfrost/ansible-opensuse
+[diodonfrost/ansible-opensuse:16.1]: https://hub.docker.com/r/diodonfrost/ansible-opensuse
 [diodonfrost/ansible-opensuse:16.0]: https://hub.docker.com/r/diodonfrost/ansible-opensuse
 [diodonfrost/ansible-opensuse:leap]: https://hub.docker.com/r/diodonfrost/ansible-opensuse
 [diodonfrost/ansible-opensuse:15.1]: https://hub.docker.com/r/diodonfrost/ansible-opensuse
@@ -224,6 +235,7 @@ Provides docker containers use for testing ansible role on some operating system
 [diodonfrost/ansible-gentoo:latest]: https://hub.docker.com/r/diodonfrost/ansible-gentoo
 [diodonfrost/ansible-clearlinux:latest]: https://hub.docker.com/r/diodonfrost/ansible-clearlinux
 [diodonfrost/ansible-pureos:byzantium]: https://hub.docker.com/r/diodonfrost/ansible-pureos
+[diodonfrost/ansible-ubi-minimal:10]: https://hub.docker.com/r/diodonfrost/ansible-ubi-minimal
 [diodonfrost/ansible-ubi-minimal:9]: https://hub.docker.com/r/diodonfrost/ansible-ubi-minimal
 [diodonfrost/ansible-ubi-minimal:8]: https://hub.docker.com/r/diodonfrost/ansible-ubi-minimal
 [diodonfrost/ansible-rockylinux:10]: https://hub.docker.com/r/diodonfrost/ansible-rockylinux
