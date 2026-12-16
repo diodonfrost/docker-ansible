@@ -32,6 +32,9 @@ jobs:
             version: "16.0"
             platform: "linux/amd64,linux/arm64/v8"
           - image: opensuse
+            version: "16.1"
+            platform: "linux/amd64,linux/arm64/v8"
+          - image: opensuse
             version: "leap"
             platform: "linux/amd64,linux/arm64/v8"
 
