@@ -19,6 +19,9 @@ jobs:
       matrix:
         distribution:
           - image: amazonlinux
+            version: "2027"
+            platform: "linux/amd64,linux/arm64/v8"
+          - image: amazonlinux
             version: "2023"
             platform: "linux/amd64,linux/arm64/v8"
           - image: amazonlinux
